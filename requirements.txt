@@ -1,0 +1,11 @@
+﻿numpy
+pandas
+matplotlib
+pillow
+opencv-python
+pyyaml
+scikit-learn
+gradio
+ipycanvas
+ipyevents
+ipywidgets

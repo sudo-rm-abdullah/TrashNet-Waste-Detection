@@ -1,0 +1,16 @@
+﻿# Datasets & generated artifacts
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.txt
+!requirements.txt
+*.yaml
+
+# Caches & backups
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+_backup*/
