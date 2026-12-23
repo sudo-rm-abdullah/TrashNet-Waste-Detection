@@ -481,7 +481,7 @@ The repository's `requirements.txt` lists:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/sudo-rm-abdullah/taco_waste_detection.git
+git clone https://github.com/sudo-rm-abdullah/TrashNet-Waste-Detection.git
 cd taco_waste_detection
 ```
 
