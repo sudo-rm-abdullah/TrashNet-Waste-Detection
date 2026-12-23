@@ -588,11 +588,11 @@ Generated outputs are written relative to the dataset workspace configured in th
 
 ## References
 
-- [TACO — Trash Annotations in Context](http://tacodataset.org/)
-- [TACO dataset paper — Trash Annotations in Context for Litter Detection](https://arxiv.org/abs/2003.06975)
-- [Ultralytics — Object Detection Dataset Format](https://docs.ultralytics.com/datasets/detect/)
-- [Ultralytics — Segmentation Dataset Format](https://docs.ultralytics.com/datasets/segment/)
-- [scikit-learn — Agglomerative Clustering](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html)
+- [TACO - Trash Annotations in Context](http://tacodataset.org/)
+- [TACO dataset paper - Trash Annotations in Context for Litter Detection](https://arxiv.org/abs/2003.06975)
+- [Ultralytics - Object Detection Dataset Format](https://docs.ultralytics.com/datasets/detect/)
+- [Ultralytics - Segmentation Dataset Format](https://docs.ultralytics.com/datasets/segment/)
+- [scikit-learn - Agglomerative Clustering](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html)
 - [Gradio documentation](https://www.gradio.app/docs)
 - [ipycanvas documentation](https://ipycanvas.readthedocs.io/)
 
