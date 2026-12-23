@@ -1,4 +1,4 @@
-# TACO Waste Detection — Dataset Engineering & Annotation Toolkit
+# TACO Waste Detection - Dataset Engineering & Annotation Toolkit
 
 A dataset-engineering and annotation-quality project built around the **Trash Annotations in Context (TACO)** dataset. This repository audits a 59-class YOLO-format dataset, converts polygon-based segmentation annotations into object-detection bounding boxes, analyses class imbalance and fragmented broken-glass labels, and provides interactive tools for manual annotation correction and verification.
 
